@@ -1,0 +1,2 @@
+# SERAPHIA-One-Guardian.-Two-Worlds.-Infinite-Protection.
+SERAPHIA is an AI-powered personal safety and digital privacy platform.It detects suspicious application permissions and unauthorised access.It uses AI to identify potential digital security threats.Fingerprint authentication and live location sharing support emergency protection.SERAPHIA unites digital security and personal safety in one platform.
